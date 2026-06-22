@@ -1,115 +1,507 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrew Lemus | Computer Science ePortfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background: #f5f7fa;
-            color: #333;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrew Lemus | Computer Science ePortfolio</title>
 
-        header {
-            background: #1e293b;
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
 
-        h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 45px 20px;
+      text-align: center;
+    }
 
-        h2 {
-            color: #1e293b;
-        }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
 
-        .container {
-            max-width: 1000px;
-            margin: auto;
-            padding: 30px;
-        }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
 
-        .card {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-        }
+    nav {
+      background: #0f172a;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
 
-        a {
-            color: #2563eb;
-            text-decoration: none;
-        }
+    nav a {
+      color: white;
+      margin: 0 12px;
+      font-weight: bold;
+      text-decoration: none;
+    }
 
-        a:hover {
-            text-decoration: underline;
-        }
+    nav a:hover {
+      text-decoration: underline;
+    }
 
-        ul {
-            padding-left: 20px;
-        }
+    h2 {
+      color: #1e293b;
+      margin-top: 0;
+    }
 
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #e2e8f0;
-            margin-top: 20px;
-        }
-    </style>
+    h3 {
+      color: #334155;
+      margin-bottom: 8px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin-bottom: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      padding-left: 24px;
+    }
+
+    .link-list p {
+      margin: 8px 0;
+    }
+
+    pre {
+      background: #f1f5f9;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      border-left: 4px solid #2563eb;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th {
+      background: #1e293b;
+      color: white;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #e2e8f0;
+      margin-top: 20px;
+    }
+  </style>
 </head>
+
 <body>
 
 <header>
-    <h1>Andrew Lemus</h1>
-    <p>Computer Science Student | Software Engineering | SNHU ePortfolio</p>
+  <h1>Andrew Lemus</h1>
+  <p>Computer Science Student | Software Engineering | SNHU CS 499 ePortfolio</p>
 </header>
+
+<nav>
+  <a href="#welcome">Welcome</a>
+  <a href="#self-assessment">Self-Assessment</a>
+  <a href="#code-review">Code Review</a>
+  <a href="#software-design">Software Design</a>
+  <a href="#algorithms">Algorithms</a>
+  <a href="#databases">Databases</a>
+  <a href="#outcomes">Outcomes</a>
+</nav>
 
 <div class="container">
 
-    <div class="card">
-        <h2>Welcome</h2>
-        <p>
-            Welcome to my professional ePortfolio for Southern New Hampshire University’s
-            Computer Science capstone course. This portfolio highlights my academic work,
-            technical growth, and software development projects throughout my degree program.
-        </p>
-    </div>
+  <div class="card" id="welcome">
+    <h2>Welcome</h2>
+    <p>
+      Welcome to my professional ePortfolio for Southern New Hampshire University’s
+      CS 499 Computer Science capstone course. This portfolio highlights my academic work,
+      technical growth, and software development projects throughout my degree program.
+    </p>
 
-    <div class="card">
-        <h2>Professional Self-Assessment</h2>
-        <p>Coming soon.</p>
-    </div>
+    <p>
+      My selected artifact for this ePortfolio is the Travlr Getaways full-stack web application.
+      I chose this artifact because it allowed me to demonstrate growth across three major areas
+      of computer science: software design and engineering, algorithms and data structures, and
+      databases. Throughout the capstone, I enhanced the original project by improving its
+      authentication, application structure, filtering and sorting logic, booking functionality,
+      and database analytics.
+    </p>
+  </div>
 
-    <div class="card">
-        <h2>Projects</h2>
-        <ul>
-            <li>Travlr Getaways Application Enhancement</li>
-            <li>Secure Software Development Projects</li>
-            <li>Database Design and SQL Work</li>
-        </ul>
-    </div>
+  <div class="card" id="self-assessment">
+    <h2>Professional Self-Assessment</h2>
 
-    <div class="card">
-        <h2>GitHub Profile</h2>
-        <p>
-            <a href="https://github.com/andrewlemus1" target="_blank">
-                View My GitHub Projects
-            </a>
-        </p>
+    <p>
+      My name is Andrew Lemus, and this ePortfolio represents the final project for my Bachelor
+      of Science in Computer Science program at Southern New Hampshire University. Throughout
+      this program, I have developed skills in software engineering, database design, algorithms
+      and data structures, security, testing, and full-stack application development. This portfolio
+      demonstrates my growth as a computer science student and my preparation for a career as a
+      software engineer.
+    </p>
+
+    <p>
+      The main artifact I selected for my ePortfolio is the Travlr Getaways full-stack web
+      application, originally created in CS 465. I selected this project because it gave me the
+      opportunity to work with a realistic application that included a Node.js and Express backend,
+      an Angular frontend, MongoDB database integration, authentication, routing, and administrative
+      functionality. Instead of using three unrelated artifacts, I enhanced this single application
+      across three major computer science categories: software design and engineering, algorithms
+      and data structures, and databases.
+    </p>
+
+    <p>
+      My work on this project demonstrates my ability to design and evaluate computing solutions.
+      I improved the structure and functionality of the Travlr Getaways application by adding
+      authentication, protected administrative routes, improved trip management, filtering, sorting,
+      booking functionality, and database analytics. These enhancements show that I can take an
+      existing application, review its weaknesses, and improve it with practical, maintainable
+      solutions.
+    </p>
+
+    <p>
+      This portfolio also demonstrates my ability to apply software engineering principles. I worked
+      with reusable components, API routes, service layers, JSON Web Token authentication, MongoDB
+      models, and Angular routing. I also practiced debugging, testing API endpoints, resolving errors,
+      and documenting my changes. These are important skills for professional software development
+      because real projects often require improving existing code rather than starting from scratch.
+    </p>
+
+    <p>
+      Communication has also been an important part of this project. Through my code review,
+      enhancement narratives, and documentation, I explained what changes I made, why I made them,
+      what challenges I encountered, and how the enhancements align with the computer science
+      program outcomes. This helped me practice communicating technical information clearly, which is
+      important when working with teams, stakeholders, instructors, or future employers.
+    </p>
+
+    <p>
+      Overall, this ePortfolio shows my growth from a student completing individual assignments to a
+      developer who can analyze, enhance, and explain a full-stack software application. My career
+      goal is to become a software engineer, and this project gives me a professional example of my
+      ability to work with frontend development, backend APIs, authentication, database design, and
+      application logic.
+    </p>
+  </div>
+
+  <div class="card" id="code-review">
+    <h2>Code Review</h2>
+
+    <p>
+      The code review was completed before the enhancements began. In the review, I analyzed the
+      original Travlr Getaways application and identified areas for improvement in software design,
+      algorithms and data structures, and databases. The review helped guide my enhancement plan for
+      the final project.
+    </p>
+
+    <div class="link-list">
+      <p>
+        <strong>Code Review Video:</strong>
+        <a href="https://youtu.be/rVMQE07SH_k" target="_blank">View Code Review</a>
+      </p>
+
+      <p>
+        <strong>GitHub Profile:</strong>
+        <a href="https://github.com/andrewlemus1" target="_blank">View My GitHub Projects</a>
+      </p>
+
+      <p>
+        <strong>Original Artifact Repository:</strong>
+        <a href="https://github.com/andrewlemus1/cs465-fullstack/tree/7d0525b64e2ce1063df7b3bba3da92b794fb62b4" target="_blank">View Original Artifact</a>
+      </p>
+
+      <p>
+		<strong>Enhanced Artifact Repository:</strong>
+		<a href="https://github.com/andrewlemus1/cs465-fullstack" target="_blank">View Enhanced Travlr Getaways Artifact</a>
+	  </p>
+
+	  <p>
+		<strong>Software Design Enhancement Evidence:</strong>
+		<a href="https://github.com/andrewlemus1/cs465-fullstack/tree/b73153f395338f9774f5bdf09362d2a3348b8bd5" target="_blank">View Software Design Enhancement</a>
+	  </p>
+
+	  <p>
+		<strong>Algorithms Enhancement Evidence:</strong>
+		<a href="https://github.com/andrewlemus1/cs465-fullstack/tree/f17037aa96c571de7d6579581ad0c102f9cd3159" target="_blank">View Algorithms Enhancement</a>
+	  </p>
+
+	  <p>
+		<strong>Database Enhancement Evidence:</strong>
+		<a href="https://github.com/andrewlemus1/cs465-fullstack/tree/8ce3d3e43f3ea00c893622f8978e5a8685d7c85b" target="_blank">View Database Enhancement</a>
+	  </p>
+
+	  <p>
+		<strong>Project Commit History:</strong>
+		<a href="https://github.com/andrewlemus1/cs465-fullstack/commits/main/" target="_blank">View Project Commit History</a>
+	  </p>
     </div>
+  </div>
+
+  <div class="card" id="projects">
+    <h2>Projects Included in This Portfolio</h2>
+
+    <ul>
+      <li>Travlr Getaways Software Design and Engineering Enhancement</li>
+      <li>Travlr Getaways Algorithms and Data Structures Enhancement</li>
+      <li>Travlr Getaways Database Enhancement</li>
+      <li>Code Review and Enhancement Planning</li>
+      <li>Professional Self-Assessment and Course Outcome Reflection</li>
+    </ul>
+  </div>
+
+  <div class="card" id="software-design">
+    <h2>Software Design and Engineering Enhancement</h2>
+
+    <h3>Artifact Description</h3>
+    <p>
+      The artifact selected for this category is the Travlr Getaways full-stack web application,
+      originally created in CS 465. The original application included trip information, a backend API,
+      an Angular frontend, and MongoDB integration. I selected this artifact because it gave me a strong
+      opportunity to demonstrate full-stack software engineering skills.
+    </p>
+
+    <h3>Enhancements Implemented</h3>
+    <ul>
+      <li>Added JWT-based authentication.</li>
+      <li>Implemented login functionality.</li>
+      <li>Protected administrative trip management features.</li>
+      <li>Improved Angular routing and component structure.</li>
+      <li>Added and updated trip management functionality.</li>
+      <li>Improved user experience through better navigation and page organization.</li>
+    </ul>
+
+    <h3>Skills Demonstrated</h3>
+    <p>
+      This enhancement demonstrates my ability to apply software engineering principles to a full-stack
+      application. I worked with Angular components, services, Express routes, middleware, authentication
+      logic, and protected application features. I also practiced debugging, testing, and improving the
+      maintainability of an existing codebase.
+    </p>
+
+    <h3>Course Outcome Alignment</h3>
+    <p>
+      This enhancement aligns with the course outcomes related to designing and evaluating computing
+      solutions, applying software engineering practices, and using security principles. By adding
+      authentication and protected routes, I improved both the structure and security of the application.
+    </p>
+
+    <h3>Reflection</h3>
+    <p>
+      This enhancement helped me better understand how frontend and backend systems work together in a
+      real application. One of the biggest challenges was making sure authentication worked correctly
+      across the API, Angular services, and protected routes. Completing this enhancement helped me build
+      confidence in working with full-stack application architecture.
+    </p>
+  </div>
+
+  <div class="card" id="algorithms">
+    <h2>Algorithms and Data Structures Enhancement</h2>
+
+    <h3>Artifact Description</h3>
+    <p>
+      For the algorithms and data structures category, I enhanced the trip listing functionality in the
+      Travlr Getaways application. The original application displayed trip data, but it did not provide
+      strong ways for users or administrators to search, filter, or sort the data.
+    </p>
+
+    <h3>Enhancements Implemented</h3>
+    <ul>
+      <li>Added destination search filtering.</li>
+      <li>Added price filtering.</li>
+      <li>Added duration filtering.</li>
+      <li>Added sorting functionality by price.</li>
+      <li>Improved how trip data is processed and displayed.</li>
+    </ul>
+
+    <h3>Skills Demonstrated</h3>
+    <p>
+      This enhancement demonstrates my ability to apply algorithmic thinking to improve how users interact
+      with data. Filtering and sorting require the application to evaluate collections of trip objects,
+      compare values, and return results based on user-selected conditions. These improvements made the
+      application more useful and efficient from a user perspective.
+    </p>
+
+    <h3>Course Outcome Alignment</h3>
+    <p>
+      This enhancement aligns with the course outcomes related to designing computing solutions and applying
+      computer science concepts to solve problems. By improving the way trip data is searched, filtered, and
+      sorted, I demonstrated my ability to use data structures and algorithms in a practical software
+      application.
+    </p>
+
+    <h3>Reflection</h3>
+    <p>
+      This enhancement helped me understand how important data handling is in application design. A simple
+      trip list becomes much more useful when users can search and organize the information. One challenge
+      was making sure multiple filters could work together without breaking the display logic. This helped
+      me think more carefully about edge cases, such as empty search results, missing values, and different
+      user inputs.
+    </p>
+  </div>
+
+  <div class="card" id="databases">
+    <h2>Databases Enhancement</h2>
+
+    <h3>Artifact Description</h3>
+    <p>
+      For the databases category, I enhanced the MongoDB portion of the Travlr Getaways application. The
+      original application used MongoDB to store and retrieve trip information. I expanded the database
+      functionality by adding booking-related data and analytics.
+    </p>
+
+    <h3>Enhancements Implemented</h3>
+    <ul>
+      <li>Created a booking model/schema.</li>
+      <li>Added booking creation functionality.</li>
+      <li>Connected bookings to trip codes and user email information.</li>
+      <li>Created API endpoints for booking data.</li>
+      <li>Added a booking summary endpoint.</li>
+      <li>Calculated total bookings, total travelers, and average travelers per booking.</li>
+    </ul>
+
+    <h3>Skills Demonstrated</h3>
+    <p>
+      This enhancement demonstrates my ability to design and work with databases in a full-stack application.
+      I created a new data model, connected it to the existing application, and built API routes that allow
+      booking data to be created and summarized. I also demonstrated the ability to use database information
+      for reporting and analytics.
+    </p>
+
+    <h3>Example Booking Output</h3>
+    <pre>{
+  "userEmail": "andrew@test.com",
+  "tripCode": "GALR210214",
+  "travelers": 2,
+  "notes": "Window seat preferred",
+  "_id": "6a25afffa81fc13111184ea3",
+  "bookingDate": "2026-06-07T17:53:03.993Z",
+  "__v": 0
+}</pre>
+
+    <h3>Example Analytics Output</h3>
+    <pre>{
+  "totalBookings": 1,
+  "totalTravelers": 2,
+  "averageTravelers": 2
+}</pre>
+
+    <h3>Course Outcome Alignment</h3>
+    <p>
+      This enhancement aligns with the course outcomes related to database design, data management, security,
+      and designing computing solutions. By adding booking persistence and analytics, I showed that I can
+      expand a database beyond basic storage and use it to support real application features.
+    </p>
+
+    <h3>Reflection</h3>
+    <p>
+      This enhancement helped me understand how database design affects the usefulness of an application.
+      Adding bookings made Travlr Getaways feel more like a real travel application because users could now
+      create meaningful records connected to trips. One challenge was making sure the booking model, route
+      logic, and API testing worked together correctly. After resolving the model and endpoint issues, I was
+      able to successfully create bookings and return summary analytics.
+    </p>
+  </div>
+
+  <div class="card" id="outcomes">
+    <h2>Program Outcomes Coverage</h2>
+
+    <p>
+      The completed ePortfolio demonstrates my achievement of the five Computer Science program outcomes
+      through the code review, enhanced artifacts, narratives, and professional self-assessment.
+    </p>
+
+    <table>
+      <tr>
+        <th>Program Outcome</th>
+        <th>How It Is Demonstrated</th>
+      </tr>
+
+      <tr>
+        <td>Employ strategies for building collaborative environments that enable diverse audiences to support organizational decision making in the field of computer science.</td>
+        <td>
+          Demonstrated through GitHub version control, structured project organization, code review,
+          documentation, and clear explanations of technical decisions.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Design, develop, and deliver professional-quality oral, written, and visual communications that are coherent, technically sound, and appropriately adapted to specific audiences.</td>
+        <td>
+          Demonstrated through the code review video, enhancement narratives, professional self-assessment,
+          and this ePortfolio presentation.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Design and evaluate computing solutions that solve a given problem using algorithmic principles and computer science practices and standards appropriate to its solution.</td>
+        <td>
+          Demonstrated through trip search, filtering, sorting, improved application logic, protected routes,
+          booking functionality, and database analytics.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Demonstrate an ability to use well-founded and innovative techniques, skills, and tools in computing practices for the purpose of implementing computer solutions that deliver value and accomplish industry-specific goals.</td>
+        <td>
+          Demonstrated through the use of Angular, Node.js, Express, MongoDB, RESTful API design, JWT
+          authentication, and full-stack development practices.
+        </td>
+      </tr>
+
+      <tr>
+        <td>Develop a security mindset that anticipates adversarial exploits in software architecture and designs to expose potential vulnerabilities, mitigate design flaws, and ensure privacy and enhanced security of data and resources.</td>
+        <td>
+          Demonstrated through JWT authentication, login functionality, protected administrative features,
+          and improved control over access to application resources.
+        </td>
+      </tr>
+    </table>
+  </div>
 
 </div>
 
 <footer>
-    © 2026 Andrew Lemus
+  <p>© 2026 Andrew Lemus | CS 499 Computer Science Capstone ePortfolio</p>
 </footer>
 
 </body>
 </html>
+```
